@@ -2,7 +2,7 @@ const XLSX = require("xlsx");
 const fs = require("fs");
 
 
-const buf = fs.readFileSync("sample.xls");
+const buf = fs.readFileSync("/sample.xls");
 const workbook = XLSX.read(buf, { type: "buffer" });
 
 // Convert to JSON
